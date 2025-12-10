@@ -1,0 +1,42 @@
+# Site settings
+title: Ferhad Mislim
+email: ferhadmm@hotmail.com
+description: >-
+  Full-stack software engineer specializing in backend architecture, 
+  distributed systems, and AI-driven automation.
+baseurl: ""
+url: "https://ferhadmislim.github.io"
+github_username: ferhadmislim
+linkedin_username: ferhad-mislim
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+
+# Collections
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
