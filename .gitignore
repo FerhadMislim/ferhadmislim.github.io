@@ -1,0 +1,13 @@
+setup.sh
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+.bundle/
+.DS_Store
+Gemfile.lock
+*.swp
+*.swo
+*~
+node_modules/
