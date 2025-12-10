@@ -5,7 +5,7 @@ title: Home
 
 <div class="hero">
   <h1>Ferhad Mislim</h1>
-  <p class="subtitle">Senior Full-Stack Software Engineer</p>
+  <p class="subtitle">Full-Stack Software Engineer</p>
   <img src="{{ '/assets/images/ferhad1.png' | relative_url }}" alt="Ferhad Mislim" class="hero-image">
 </div>
 
